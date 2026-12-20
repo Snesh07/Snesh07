@@ -97,7 +97,7 @@ Project Planning • Requirement Gathering • Agile/Scrum • Sprint Management
 ## 📫 <span style="background: linear-gradient(90deg, #EC4899, #8B5CF6); -webkit-background-clip: text; color: transparent;">Connect With Me</span>
 
 - **Email:** snehash302307@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/sneha-sharma-7765331ab  
+- **LinkedIn:** www.linkedin.com/in/snesh07  
 
 ---
 
