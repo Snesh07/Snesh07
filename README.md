@@ -103,6 +103,6 @@ Project Planning • Requirement Gathering • Agile/Scrum • Sprint Management
 
 <div align="center">
 
-### ⭐ <strong>Thanks for visiting — Let’s build something incredible!</strong> 🚀
+### ⭐ <strong>Thanks for visiting - Let’s build something incredible!</strong> 🚀
 
 </div>
